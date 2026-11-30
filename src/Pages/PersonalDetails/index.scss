@@ -1,0 +1,51 @@
+
+.person-details {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  min-height: 100vh;
+  background: #141414;
+  color: white;
+
+  .left {
+    width: 35%;
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+  }
+
+  .right {
+    width: 65%;
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #ccc;
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .person-details {
+    flex-direction: column;
+    padding: 20px;
+
+    .left,
+    .right {
+      width: 100%;
+    }
+
+    .left img {
+      max-width: 300px;
+    }
+  }
+}

@@ -1,0 +1,107 @@
+.movie-loader {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #141414;
+  color: white;
+  text-align: center;
+
+  .loader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  h2 {
+    font-size: 30px;
+    color: white;
+
+    span {
+      color: #ff3838;
+    }
+  }
+
+  p {
+    color: #aaa;
+  }
+
+  .film-reel {
+    width: 75px;
+    height: 75px;
+    border: 7px solid #ff3838;
+    border-radius: 50%;
+    position: relative;
+    animation: rotateReel 2s linear infinite;
+  }
+
+  .reel-center {
+    width: 18px;
+    height: 18px;
+    background: #ff3838;
+    border-radius: 50%;
+    position: absolute;
+    top: 21px;
+    left: 21px;
+  }
+
+  .reel-hole {
+    width: 12px;
+    height: 12px;
+    background: #ff3838;
+    border-radius: 50%;
+    position: absolute;
+  }
+
+  .hole-1 {
+    top: 3px;
+    left: 24px;
+  }
+
+  .hole-2 {
+    bottom: 3px;
+    left: 24px;
+  }
+
+  .hole-3 {
+    top: 24px;
+    left: 3px;
+  }
+
+  .hole-4 {
+    top: 24px;
+    right: 3px;
+  }
+
+  .loading-bar {
+    width: 200px;
+    height: 6px;
+    background: #444;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .loading-progress {
+    width: 40%;
+    height: 100%;
+    background: #ff3838;
+    animation: loading 1.5s ease-in-out infinite;
+  }
+}
+
+@keyframes rotateReel {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loading {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(250%);
+  }
+}
