@@ -13,8 +13,7 @@ const Navbar = ({ search, setSearch, onLogout, data }) => {
       <nav>
         <NavLink to="/" end>Home</NavLink>
         <NavLink to="/tv">TvShows</NavLink>
-        <NavLink to="/movies">Movies</NavLink>
-        <NavLink to="/trending">Trending</NavLink>
+        
       </nav>
 
       <div className="nav-right">

@@ -56,11 +56,23 @@ const index = ({
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
 
-        <Route
+        {/*protect the page */}
+        {/* <Route
           element={
             <ProtectedRoute user={user} loading={loading}>
               <Layout search={search} setSearch={setSearch} data={data} />
             </ProtectedRoute>
+          }
+        > */}
+
+        <Route
+          element={
+            <Layout
+              search={search}
+              setSearch={setSearch}
+              data={data}
+              user={user}
+            />
           }
         >
 
