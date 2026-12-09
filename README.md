@@ -25,7 +25,7 @@ CineWorld is a modern, responsive Movie and TV Catalog application built with **
 ## 📦 Getting Started
 
 ### Prerequisites
-- Node.js (v18 or higher recommended)
+- react.js 
 - npm or yarn
 - A Firebase project (for authentication) and API key (if using TMDB)
 
